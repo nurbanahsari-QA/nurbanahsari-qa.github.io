@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nurbanahsari QA portfolio</title>
+<meta name="claude:search" content="Personal portfolio and online CV of a software quality assurance engineer, in English and Indonesian. It shows work history on a timeline, testing and automation skills, sample test projects, two work stories, certificates and contact details. Deep plum first screen with a photo and a test-run window. Also known as a QA resume website.">
+<meta name="description" content="Nurbanahsari, QA Engineer in Jakarta. Manual testing, SIT/UAT and test automation with Selenium and ServiceNow ATF. Open to remote and freelance work.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0b13);--ink:light-dark(#2a0f1a,#f8e9ed);--soft:light-dark(#6b4a56,#cfaab5);--rose:light-dark(#f7e4e8,#30131f);--line:light-dark(#e3c5cd,#53283a);--plum:#4a1629;--mint:#8ff0cd;--bar:light-dark(#a02850,#ea7a9d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,p,ul{margin:0}h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:800;text-wrap:balance}h3{font-size:20px;line-height:1.25}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.lead{color:var(--soft);max-width:62ch;margin-top:12px}.rose{background:var(--rose)}
+html[data-lang=en] [lang=id],html[data-lang=id] [lang=en]:not(html){display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#3a1020;color:#fff;padding:8px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;font-size:16px;padding:10px 0}nav b{margin-right:auto;font-size:18px}
+nav div div{display:flex;background:#5c2338;border-radius:99px;padding:3px}
+nav button{font:600 15px Figtree,sans-serif;min-width:46px;min-height:44px;border:0;border-radius:99px;background:none;color:#fff;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:#3a1020}
+@media(max-width:760px){nav a{display:none}}
+header{background:radial-gradient(90% 120% at 85% 10%,#7a2745,var(--plum) 60%);color:#fff}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:26px}.who img{flex:none;object-fit:cover;width:104px;height:104px;border-radius:50%;border:3px solid #fff}
+.who b{display:block;font-size:22px}.who span{color:#f0cdd7}
+h1{font-size:clamp(36px,4.6vw,56px);line-height:1.04;letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+header p{margin-top:18px;color:#f6dde4;max-width:50ch}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.go a{padding:13px 22px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--mint)}.go a:first-child{background:var(--mint);color:#2a0f1a}
+.run{background:#1c0710;border-radius:16px;box-shadow:0 30px 70px #1c071099;overflow:hidden;font:15px/1.5 "JetBrains Mono",ui-monospace,monospace}
+.run>p{margin:0;max-width:none;background:#2d0f1b;color:#e5bdc9;padding:12px 18px;display:flex;gap:7px;align-items:center;font-size:14px}.run i{width:11px;height:11px;border-radius:50%;background:#7d4257}.run i:nth-child(3){margin-right:10px}
+.run ul{list-style:none;padding:18px}.run li{padding:8px 0 8px 32px;position:relative}.run li::before{content:"✓";position:absolute;left:4px;color:var(--mint);font-weight:600}.run li.w{color:#d3a9b6}.run li.w::before{content:"○";color:#f29cb6}
+.run div{border-top:1px solid #4b2131;padding:14px 18px;color:var(--mint);font-weight:600}.run div em{color:#f29cb6;font-style:normal}
+@media(max-width:860px){header .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav><div class="in"><b>Nurbanahsari</b>
+<a href="#experience"><span lang="en">Experience</span><span lang="id">Pengalaman</span></a>
+<a href="#skills"><span lang="en">Skills</span><span lang="id">Keahlian</span></a>
+<a href="#projects"><span lang="en">Projects</span><span lang="id">Project</span></a>
+<a href="#contact"><span lang="en">Contact</span><span lang="id">Kontak</span></a>
+<div role="group" aria-label="Language / Bahasa"><button id="b-id" data-l="id" aria-label="Bahasa Indonesia">ID</button><button id="b-en" data-l="en" aria-label="English">EN</button></div></div></nav>
+
+<header class="band"><div class="in"><div>
+<div class="who"><img src="photo.jpg" alt="Nurbanahsari" width="104" height="104"><div><b>Nurbanahsari</b><span><span lang="en">QA Engineer, manual and automation, Jakarta</span><span lang="id">QA Engineer, manual dan automation, Jakarta</span></span></div></div>
+<h1><span lang="en">I test the software your business runs on.</span><span lang="id">Saya menguji software yang menjalankan bisnis Anda.</span></h1>
+<p><span lang="en">More than 8 years of testing enterprise, payment and marketplace applications. I started in customer support, so I look at a product from the user’s side and trace bugs to their root cause.</span><span lang="id">Lebih dari 8 tahun menguji aplikasi enterprise, pembayaran, dan marketplace. Saya memulai karier di customer support, jadi terbiasa melihat produk dari sisi pengguna dan menelusuri bug sampai ke akar masalahnya.</span></p>
+<p><b><span lang="en">Open to remote roles, and freelance work up to 4 hours a day.</span><span lang="id">Terbuka untuk peluang remote, dan freelance hingga 4 jam per hari.</span></b></p>
+<div class="go"><a href="#contact"><span lang="en">Contact me</span><span lang="id">Hubungi saya</span></a><a href="#projects"><span lang="en">See projects</span><span lang="id">Lihat project</span></a></div></div>
+<div class="run"><p><i></i><i></i><i></i>career.spec</p><ul>
+<li><span lang="en">has more than 8 years in QA</span><span lang="id">berpengalaman lebih dari 8 tahun di QA</span></li>
+<li><span lang="en">was sole QA for an Australian law firm’s system</span><span lang="id">satu-satunya QA untuk sistem firma hukum Australia</span></li>
+<li><span lang="en">built 26 automated tests in ServiceNow</span><span lang="id">membuat 26 automated test di ServiceNow</span></li>
+<li><span lang="en">holds two Selenium bootcamp certificates</span><span lang="id">punya dua sertifikat bootcamp Selenium</span></li>
+<li><span lang="en">understands users, after nearly 6 years in support</span><span lang="id">paham pengguna, setelah hampir 6 tahun di support</span></li>
+<li class="w"><span lang="en">publishes sample projects on GitHub</span><span lang="id">menerbitkan contoh project di GitHub</span></li>
+</ul><div>5 <span lang="en">passed</span><span lang="id">lulus</span>, <em>1 <span lang="en">in progress</span><span lang="id">sedang dikerjakan</span></em></div></div>
+</div></header>
+
+<style>
+.tl{margin-top:38px}.job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.job h3+p{font-weight:600}.job small{font-size:15px;color:var(--soft)}
+.tr{height:14px;border-radius:9px;background:var(--rose);position:relative;margin:7px 0 14px}.tr i{position:absolute;top:0;height:14px;border-radius:9px;background:var(--bar)}.tr i.s{background:light-dark(#d5a0b0,#7a4558)}
+.tr i.l{background:light-dark(#2f9e7a,#8ff0cd)}.job ul{margin:0;padding-left:20px;max-width:68ch}.job li{margin:5px 0}.job div>p{max-width:66ch}.ax span{position:absolute}.ax{position:relative;height:26px;font-size:14px;color:var(--soft);margin-left:340px}
+.key{font-size:15px;color:var(--soft);margin-top:14px}.key i{display:inline-block;width:22px;height:10px;border-radius:9px;background:var(--bar);margin-right:7px}.key i.l{background:light-dark(#2f9e7a,#8ff0cd);margin-left:18px}.key i.s{background:light-dark(#d5a0b0,#7a4558);margin-left:18px}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}.ax{margin-left:0}}
+</style>
+<section class="band" id="experience"><div class="in">
+<h2><span lang="en">From answering complaints to preventing them</span><span lang="id">Dari menangani komplain menjadi mencegahnya</span></h2>
+<p class="lead"><span lang="en">I began in call centres and reconciliation, then moved into QA. I still test the way a frustrated user would.</span><span lang="id">Saya memulai karier di call center dan rekonsiliasi, lalu pindah ke QA. Sampai sekarang saya menguji dengan sudut pandang pengguna yang sedang kesal.</span></p>
+<p class="key"><i></i><span>QA</span><i class="s"></i><span lang="en">Support and operations</span><span lang="id">Support dan operasional</span><span style="white-space:nowrap"><i class="l"></i><span lang="en">Learning</span><span lang="id">Belajar</span></span></p>
+<div class="tl"><div class="ax"><span style="left:0.0%">2008</span><span style="left:21.1%">2012</span><span style="left:42.1%">2016</span><span style="left:63.2%">2020</span><span style="left:84.2%">2024</span></div>
+<div class="job"><div><h3>PT Mitra Solusi Telematika</h3><p>Software Quality Assurance Tester</p><small><span lang="en">Mar 2026 to present</span><span lang="id">Mar 2026 sampai sekarang</span></small></div><div><div class="tr"><i style="left:95.6%;width:4.4%"></i></div><ul><li><span lang="en">SIT and UAT for an IT service platform on ServiceNow, through to smoke tests after each production release</span><span lang="id">SIT dan UAT untuk platform layanan IT berbasis ServiceNow, sampai smoke test setelah rilis ke production</span></li><li><span lang="en">Built 26 automated tests in ServiceNow ATF for incident, licence and network flows, and now developing Selenium versions</span><span lang="id">Membangun 26 automated test di ServiceNow ATF untuk alur incident, lisensi, dan jaringan, dan sedang mengembangkan versi Selenium-nya</span></li><li><span lang="en">Tested Power BI dashboards from SIT and UAT to release</span><span lang="id">Menguji dashboard Power BI, dari SIT dan UAT sampai rilis</span></li><li><span lang="en">Trace bugs to their root cause and retest the fixes</span><span lang="id">Menelusuri akar masalah bug dan menguji ulang perbaikannya</span></li><li><span lang="en">Write test plans, scenarios and effort estimates, including as the only tester on one service</span><span lang="id">Menyusun test plan, skenario, dan estimasi mandays, termasuk sebagai satu-satunya tester di satu layanan</span></li><li><span lang="en">Introduce new features to the support teams</span><span lang="id">Memberikan sosialisasi fitur baru ke tim support</span></li></ul></div></div>
+<div class="job"><div><h3><span lang="en">Skill development</span><span lang="id">Pengembangan skill</span></h3><p>AfterOffice Academy</p><small><span lang="en">Aug to Nov 2025</span><span lang="id">Agu sampai Nov 2025</span></small></div><div><div class="tr"><i class="l" style="left:92.4%;width:1.8%"></i></div><p><span lang="en">Completed two QA Automation Selenium bootcamps.</span><span lang="id">Menyelesaikan dua bootcamp QA Automation Selenium.</span></p></div></div>
+<div class="job"><div><h3>PT Kreatifitas Sinergisme Teknoindo (KST)</h3><p>Quality Assurance Analyst</p><small><span lang="en">Dec 2021 to Apr 2025</span><span lang="id">Des 2021 sampai Apr 2025</span></small></div><div><div class="tr"><i style="left:73.3%;width:17.9%"></i></div><p><b><span lang="en">Client: Gadens, an Australian law firm</span><span lang="id">Klien: Gadens, firma hukum di Australia</span></b></p><ul><li><span lang="en">Took over as sole QA for GPS Recoveries, which manages debt recovery through to legal action, and tested every user role</span><span lang="id">Melanjutkan peran QA sebagai satu-satunya penguji GPS Recoveries, sistem penagihan utang sampai proses hukum, dan menguji semua role pengguna</span></li><li><span lang="en">Worked every day with one developer and the client’s users, in English, over Teams, WhatsApp and email</span><span lang="id">Bekerja setiap hari dengan satu developer dan pengguna di Australia, dalam bahasa Inggris, lewat Teams, WhatsApp, dan email</span></li><li><span lang="en">Ran the QA process that helped catch bugs earlier</span><span lang="id">Menjalankan proses QA yang membantu menemukan bug lebih dini</span></li><li><span lang="en">Explored Selenium for automation and managed work in Azure DevOps</span><span lang="id">Mengeksplorasi Selenium untuk automation dan mengelola pekerjaan di Azure DevOps</span></li></ul></div></div>
+<div class="job"><div><h3>Airfrov (HM2B Pte. Ltd.)</h3><p>Software Quality Assurance</p><small><span lang="en">Aug 2018 to Mar 2020</span><span lang="id">Agu 2018 sampai Mar 2020</span></small></div><div><div class="tr"><i style="left:55.7%;width:8.8%"></i></div><ul><li><span lang="en">Sole QA for a Singapore marketplace website where travellers bring back items for shoppers</span><span lang="id">Satu-satunya QA untuk website marketplace jasa titip asal Singapura</span></li><li><span lang="en">Tested both sides, from request and payment to delivery and traveller commission</span><span lang="id">Menguji alur requester dan traveler, dari permintaan barang dan pembayaran sampai barang diterima dan komisi cair</span></li><li><span lang="en">Wrote my first Selenium tests: sign-up, login, edit profile and logout</span><span lang="id">Membuat test Selenium pertama saya: sign-up, login, edit profil, dan logout</span></li></ul></div></div>
+<div class="job"><div><h3>MatchMove</h3><p><span lang="en">Customer Support, then Software QA</span><span lang="id">Customer Support, lalu Software QA</span></p><small><span lang="en">Mar 2012 to 2017</span><span lang="id">Mar 2012 sampai 2017</span></small></div><div><div class="tr"><i class="s" style="left:21.9%;width:26.3%"></i><i style="left:32.4%;width:15.8%"></i></div><ul><li><span lang="en">Tested every module of MMVPay Singapore, a virtual prepaid card for online shopping, using Jira and TestRail</span><span lang="id">Menguji semua modul MMVPay Singapura, kartu prepaid virtual untuk belanja online, dengan Jira dan TestRail</span></li><li><span lang="en">Received two Dedication Awards while in customer support</span><span lang="id">Menerima dua Dedication Award saat di customer support</span></li></ul></div></div>
+<div class="job"><div><h3>PT Teracord Indonesia</h3><p>Reconcile Staff</p><small><span lang="en">Jul 2010 to Oct 2011</span><span lang="id">Jul 2010 sampai Okt 2011</span></small></div><div><div class="tr"><i class="s" style="left:13.2%;width:7%"></i></div><p><span lang="en">Reconciled transactions with telecom operators and authorised refunds.</span><span lang="id">Rekonsiliasi transaksi dengan operator telekomunikasi dan otorisasi refund.</span></p></div></div>
+<div class="job"><div><h3>PT Ezyload Nusantara</h3><p>Call Center</p><small><span lang="en">Jan 2008 to Oct 2011</span><span lang="id">Jan 2008 sampai Okt 2011</span></small></div><div><div class="tr"><i class="s" style="left:0;width:20.2%"></i></div><p><span lang="en">Handled complaints about failed transactions and system issues.</span><span lang="id">Menangani komplain transaksi gagal dan kendala sistem.</span></p></div></div>
+</div></div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:36px}.sk ul{list-style:none;padding:0;margin-top:14px}.sk li{padding:12px 0;border-top:1px solid var(--line)}.sk .n{color:var(--soft)}.sk li b{display:block}.sk li>span{color:var(--soft);font-size:16px}
+@media(max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band rose" id="skills"><div class="in">
+<h2><span lang="en">What I use, and how well I know it</span><span lang="id">Yang saya kuasai, dan seberapa dalam</span></h2>
+<div class="sk">
+<div><h3><span lang="en">Core</span><span lang="id">Utama</span></h3><p class="n"><span lang="en">My everyday work</span><span lang="id">Pekerjaan sehari-hari</span></p><ul><li><b><span lang="en">Manual and regression testing</span><span lang="id">Manual dan regression testing</span></b><span lang="en">Every role since MatchMove</span><span lang="id">Di semua pekerjaan sejak MatchMove</span></li><li><b>SIT &amp; UAT</b><span lang="en">Scenarios, execution and evidence</span><span lang="id">Skenario, eksekusi, dan evidence</span></li><li><b><span lang="en">Test planning</span><span lang="id">Test planning</span></b><span lang="en">Test plans and effort estimates</span><span lang="id">Test plan dan estimasi mandays</span></li><li><b><span lang="en">Bug investigation</span><span lang="id">Investigasi bug</span></b><span lang="en">Reproduce, find the cause, retest</span><span lang="id">Reproduksi, cari penyebab, uji ulang</span></li><li><b>Selenium</b><span lang="en">Three bootcamps, Airfrov and MST</span><span lang="id">Tiga bootcamp, Airfrov, dan MST</span></li><li><b>ServiceNow ATF</b><span lang="en">26 tests at MST</span><span lang="id">26 test di MST</span></li><li><b>Azure DevOps</b><span lang="en">KST and MST</span><span lang="id">KST dan MST</span></li></ul></div>
+<div><h3><span lang="en">Working knowledge</span><span lang="id">Bisa dipakai</span></h3><p class="n"><span lang="en">I can use these on a project</span><span lang="id">Siap dipakai di project</span></p><ul><li><b>Java, TestNG</b><span lang="en">Juara Coding bootcamp and sample project</span><span lang="id">Bootcamp Juara Coding dan contoh project</span></li><li><b>Postman</b><span lang="en">API tests in the sample project</span><span lang="id">Test API di contoh project</span></li><li><b>JavaScript, WebdriverIO</b><span lang="en">Web tests in the sample project</span><span lang="id">Test web di contoh project</span></li><li><b>Jira, TestRail</b><span>MatchMove</span></li><li><b>Power BI</b><span lang="en">Dashboard testing at MST</span><span lang="id">Pengujian dashboard di MST</span></li></ul></div>
+<div><h3><span lang="en">Basics</span><span lang="id">Dasar</span></h3><p class="n"><span lang="en">Learned and practised</span><span lang="id">Sudah dipelajari dan dilatih</span></p><ul><li><b>Python, Pytest</b><span lang="en">Practice framework with page objects</span><span lang="id">Latihan framework dengan page object</span></li><li><b>Appium</b><span lang="en">Android practice tests</span><span lang="id">Latihan test Android</span></li><li><b>Cucumber BDD</b><span lang="en">Feature files and step definitions</span><span lang="id">Feature file dan step definition</span></li><li><b>REST Assured, Katalon</b><span lang="en">API practice</span><span lang="id">Latihan API</span></li></ul></div>
+</div></div></section>
+
+<style>
+.pj{display:grid;gap:0;margin-top:36px}.pj article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 150px;gap:10px 32px;padding:26px 0;border-top:1px solid #8a4a60}.pj p{color:#f3d7df}.pj code{font:15px "JetBrains Mono",monospace;color:var(--mint)}.pj strong{justify-self:end;align-self:start;font-size:15px;border:1px solid #f29cb6;color:#ffc9d8;border-radius:99px;padding:5px 14px}
+.pj .v{justify-self:end;align-self:start;background:var(--mint);color:#2a0f1a;font-weight:700;font-size:15px;border-radius:99px;padding:11px 16px;text-decoration:none;white-space:nowrap}.dk{background:var(--plum);color:#fff}.dk .lead,.st p{color:#f3d7df}.st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px}.st>div{background:#5f2239;border-radius:16px;padding:26px}.st p{margin-top:10px}
+@media(max-width:760px){.pj article{grid-template-columns:minmax(0,1fr)}.pj strong,.pj .v{justify-self:start}.st{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dk" id="projects"><div class="in">
+<h2><span lang="en">Projects that show how I test</span><span lang="id">Project yang menunjukkan cara saya menguji</span></h2>
+<p class="lead"><span lang="en">My work for employers is confidential, so these projects use public practice sites. Both will be on GitHub soon.</span><span lang="id">Pekerjaan saya di perusahaan bersifat rahasia, jadi project ini memakai situs latihan publik. Keduanya segera hadir di GitHub.</span></p>
+<div class="pj">
+<article id="p-sauce"><div><h3><span lang="en">Online shop regression</span><span lang="id">Regression toko online</span></h3><code>Java, Selenium, TestNG, Allure</code></div><p><span lang="en">15 test cases for Sauce Demo: login, sorting, cart, checkout and totals. Run against accounts that are broken on purpose, the tests caught the defects, written up as 6 bug reports.</span><span lang="id">15 test case untuk Sauce Demo: login, sorting, keranjang, checkout, dan total harga. Saat dijalankan dengan akun yang sengaja dirusak, test ini menangkap bug-nya, yang ditulis menjadi 6 laporan bug.</span></p><strong><span lang="en">On GitHub soon</span><span lang="id">Segera di GitHub</span></strong></article>
+<article id="p-wam"><div><h3><span lang="en">Web, API and mobile</span><span lang="id">Web, API, dan mobile</span></h3><code>WebdriverIO, Postman, Appium</code></div><p><span lang="en">A purchase on Demoblaze, a REST API and an Android app. Includes a real bug I found: Demoblaze prints the wrong month on every order.</span><span lang="id">Alur pembelian di Demoblaze, REST API, dan aplikasi Android. Termasuk bug asli yang saya temukan: Demoblaze menampilkan bulan yang salah di setiap order.</span></p><strong><span lang="en">On GitHub soon</span><span lang="id">Segera di GitHub</span></strong></article>
+</div>
+<div class="st"><div><h3><span lang="en">Work story: automation in ServiceNow</span><span lang="id">Cerita kerja: automation di ServiceNow</span></h3><p><span lang="en">I built 26 automated tests in 4 suites for incident, licence and network flows. They follow a request from submission through approval to completion, including a rejected approval. A Selenium version is in development.</span><span lang="id">Saya membangun 26 automated test dalam 4 suite untuk alur incident, lisensi, dan jaringan. Test mencakup alur dari request sampai approval dan penyelesaian, termasuk kasus approval ditolak. Versi Selenium-nya sedang dikembangkan.</span></p></div>
+<div><h3><span lang="en">Work story: sole QA for an Australian client</span><span lang="id">Cerita kerja: satu-satunya QA untuk klien Australia</span></h3><p><span lang="en">I tested GPS Recoveries, the system Gadens uses to manage debt recovery through to legal action. I worked daily with one developer and the users in Australia, tested every role and helped catch bugs earlier.</span><span lang="id">Saya menguji GPS Recoveries milik Gadens, sistem pengelolaan penagihan utang sampai proses hukum. Saya bekerja setiap hari dengan satu developer dan pengguna di Australia, menguji semua role, dan membantu menemukan bug lebih dini.</span></p></div></div>
+</div></section>
+
+<style>
+.of{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.of ul{padding-left:20px;margin-top:16px}.of li{margin:9px 0}.of h2{font-size:clamp(26px,3vw,34px)}.of p{margin-top:16px}.of p b{display:block}
+@media(max-width:760px){.of{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in of"><div>
+<h2><span lang="en">What you can hire me for</span><span lang="id">Yang bisa saya bantu</span></h2>
+<ul><li><span lang="en">Manual and regression testing for web applications</span><span lang="id">Manual dan regression testing untuk aplikasi web</span></li><li><span lang="en">Test plans, scenarios and SIT/UAT documents</span><span lang="id">Test plan, skenario, dan dokumen SIT/UAT</span></li><li><span lang="en">Automating your main web flows with Selenium</span><span lang="id">Automation alur utama web Anda dengan Selenium</span></li><li><span lang="en">ServiceNow testing, manual or with ATF</span><span lang="id">Testing ServiceNow, manual atau dengan ATF</span></li></ul><p><span lang="en">Remote, up to 4 hours a day for freelance work.</span><span lang="id">Remote, hingga 4 jam per hari untuk freelance.</span></p></div>
+<div><h2><span lang="en">Education and certificates</span><span lang="id">Pendidikan dan sertifikat</span></h2>
+<p><b>AfterOffice Academy</b><span lang="en">Intensive Bootcamp QA Automation Selenium, Nov 2025</span><span lang="id">Intensive Bootcamp QA Automation Selenium, Nov 2025</span></p>
+<p><b>AfterOffice Academy</b><span lang="en">Mini Bootcamp QA Automation Selenium, Aug 2025</span><span lang="id">Mini Bootcamp QA Automation Selenium, Agu 2025</span></p>
+<p><b>Juara Coding</b><span lang="en">Software Quality Assurance bootcamp, 2022. Score 3.65, rated very good</span><span lang="id">Bootcamp Software Quality Assurance, 2022. Nilai 3,65 (Sangat Baik)</span></p>
+<p><b>LP3I Pondok Gede</b><span lang="en">Diploma, Secretary, 2006 to 2007</span><span lang="id">Diploma Sekretaris, 2006 sampai 2007</span></p>
+<p><b><span lang="en">Languages</span><span lang="id">Bahasa</span></b><span lang="en">Indonesian and English</span><span lang="id">Indonesia dan Inggris</span></p></div></div></section>
+
+<style>
+#contact .go a{border-color:var(--bar)}#contact .go a:first-child{background:var(--bar);color:light-dark(#fff,#2a0f1a)}#contact .big{font-size:clamp(20px,3vw,30px);font-weight:700;margin-top:18px}
+footer{background:#3a1020;color:#f0cdd7;padding:22px max(5vw,16px);font-size:15px}
+</style>
+<section class="band rose" id="contact"><div class="in">
+<h2><span lang="en">Have something that needs testing?</span><span lang="id">Ada yang perlu diuji?</span></h2>
+<p class="big">nurbanahsari@gmail.com</p>
+<div class="go"><a href="mailto:nurbanahsari@gmail.com?subject=QA%20remote%20opportunity"><span lang="en">Remote role</span><span lang="id">Tawaran remote</span></a>
+<a href="mailto:nurbanahsari@gmail.com?subject=QA%20freelance%20project"><span lang="en">Freelance project</span><span lang="id">Project freelance</span></a>
+<a href="https://www.linkedin.com/in/nurbanahsari-1a85174b/">LinkedIn</a>
+<a href="https://github.com/nurbanahsari-QA">GitHub</a></div></div></section>
+<footer><div class="in">Nurbanahsari, Jakarta, Indonesia</div></footer>
+<script>{
+const root=document.documentElement,bs=document.querySelectorAll('nav button');
+const set=l=>{root.lang=root.dataset.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
+let l=/^#(id|en)$/.test(location.hash)?location.hash.slice(1):null;
+try{l=l||localStorage.getItem('lang')}catch{}
+set(l==='id'||l==='en'?l:/^id/i.test(navigator.language)?'id':'en');
+bs.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.l);try{localStorage.setItem('lang',b.dataset.l)}catch{}}));
+}</script>
+</body></html>
