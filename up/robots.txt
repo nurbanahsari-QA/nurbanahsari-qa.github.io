@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ryu-kitchen.pages.dev/sitemap.xml
